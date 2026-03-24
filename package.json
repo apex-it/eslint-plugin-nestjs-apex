@@ -37,7 +37,7 @@
     "@eslint/eslintrc": "^3.0.2",
     "@typescript-eslint/scope-manager": "7.5.0",
     "@typescript-eslint/utils": "7.5.0",
-    "eslint-module-utils": "2.8.1",
+    "eslint-module-utils": "2.12.1",
     "reflect-metadata": "0.2.2",
     "v18": "^1.0.2"
   },
