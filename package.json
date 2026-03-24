@@ -54,7 +54,7 @@
     "@typescript-eslint/rule-tester": "^7.4.0",
     "class-validator": "^0.14.1",
     "eslint": "8.57.0",
-    "eslint-config-prettier": "9.1.0",
+    "eslint-config-prettier": "10.1.8",
     "eslint-plugin-import": "2.29.1",
     "eslint-plugin-jsdoc": "48.2.2",
     "eslint-plugin-prefer-arrow": "1.2.3",
